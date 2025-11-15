@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>St. Jude SS - Home</title>
+  <style>
+    /* Reset & base styles */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #222; }
+
+    /* Header */
+    header {
+      width: 100%;
+      background: #cedae6;
+      color: rgb(29, 8, 146);
+      text-align: center;
+      padding: 15px 0;
+    }
+    header h1 { font-size: 2em; }
+    header p { font-style: italic; }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #003366;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 20px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: #002244;
+      border-radius: 5px;
+    }
+    nav img {
+      width: 60px;
+      height: 60px;
+      margin: 0 20px;
+      border-radius: 10%;
+      background: white;
+    }
+
+    /* Slider */
+    .slider {
+      position: relative;
+      margin-top: 0;
+    }
+    .slides {
+      position: relative;
+      width: 100%;
+      height: 70vh;
+      overflow: hidden;
+    }
+    .slides img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+    .slides img.active { opacity: 1; }
+    .slide-message {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: white;
+      font-size: 1.8em;
+      text-shadow: 2px 2px 5px black;
+      text-align: center;
+      width: 90%;
+    }
+    .slider-buttons {
+      position: absolute;
+      top: 50%;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      transform: translateY(-50%);
+      padding: 0 10px;
+    }
+    .slider-buttons button {
+      background: rgba(0,0,0,0.5);
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      cursor: pointer;
+      font-size: 1.5em;
+      border-radius: 5px;
+    }
+
+    /* Welcome Section */
+    .welcome {
+      display: grid;
+      grid-template-columns: 1fr;
+      padding: 60px 20px;
+      text-align: center;
+      font-size: 1.2em;
+      background: #f5f5f5;
+      line-height: 1.8;
+    }
+
+    /* Image Grid */
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0;
+    }
+    .image-grid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Messages */
+    .message-section {
+      padding: 40px 20px;
+      text-align: center;
+      background: #549bd4;
+      margin: 0;
+      border-radius: 0;
+      color: white;
+    }
+    .message-section img {
+      width: 200px;
+      height: 200px;
+      border: 5px solid #004080;
+      border-radius: 10%;
+      margin-bottom: 20px;
+      object-fit: cover;
+    }
+    .message-section p {
+      font-size: 1.1em;
+      max-width: 800px;
+      margin: 10px auto;
+    }
+    .message-section h1 {
+      margin-bottom: 20px;
+      font-size: 1.8em;
+    }
+
+    /* Footer */
+    footer {
+      background: #002244;
+      color: white;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      padding: 20px;
+      text-align: left;
+    }
+    footer div {
+      width: 30%;
+      min-width: 220px;
+      margin-bottom: 20px;
+    }
+    footer h3 {
+      border-bottom: 2px solid white;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+      font-size: 1.2em;
+    }
+    footer a {
+      color: #99ccff;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    .copyright {
+      text-align: center;
+      background: #001122;
+      color: white;
+      padding: 10px;
+      font-size: 0.9em;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 992px) {
+      header h1 { font-size: 1.8em; }
+      .slides { height: 60vh; }
+      .slide-message { font-size: 1.4em; }
+    }
+
+    @media (max-width: 768px) {
+      nav { flex-direction: column; }
+      nav img { margin: 10px 0; }
+      nav a { padding: 10px; }
+      .slides { height: 50vh; }
+      .image-grid { grid-template-columns: 1fr; }
+      .message-section img { width: 150px; height: 150px; }
+      .message-section p { font-size: 1em; }
+    }
+
+    @media (max-width: 480px) {
+      header h1 { font-size: 1.5em; }
+      .slide-message { font-size: 1.1em; }
+      nav a { padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ST JUDE SECONDARY SCHOOL</h1>
+  <p><em>Education is Wealth</em></p>
+</header>
+
+<nav>
+  <a href="index.html">HOME</a>
+  <a href="about.html">ABOUT</a>
+  <img src="images/logo.png" alt="School Logo">
+  <a href="services.html">SERVICES</a>
+  <a href="gallery.html">GALLERY</a>
+  <a href="contact.html">CONTACT</a>
+</nav>
+
+<!-- Slider -->
+<div class="slider">
+  <div class="slides">
+    <img src="images/over view.jpeg" class="active" alt="Slide 1">
+    <img src="images/prefectrial body.jpg" alt="Slide 2">
+    <img src="images/a level.jpeg" alt="Slide 3">
+    <img src="images/celebration.jpg" alt="Slide 4">
+    <img src="images/photo.jpg" alt="Slide 5">
+    <div class="slide-message">
+      <p>Welcome to St. Jude SS – Our home away from home</p>
+    </div>
+    <div class="slider-buttons">
+      <button id="prev">&#10094;</button>
+      <button id="next">&#10095;</button>
+    </div>
+  </div>
+</div>
+
+<!-- Welcome Message -->
+<div class="welcome">
+  <p>Providing quality education for a brighter future. Join us to unlock your potential! St. Jude Secondary School is a model school for yesterday, today, and tomorrow. This is reflected in our UNEB results for both O' and A' level. We have always maintained academic excellence with our dedicated staff nurturing our students.</p>
+</div>
+
+<!-- Image Grid -->
+<div class="image-grid">
+  <img src="images/ict.jpeg" alt="ICT Lab">
+  <img src="images/candidates.jpg" alt="Candidates">
+  <img src="images/celebration.jpg" alt="Science Lab">
+  <img src="images/A LEVEL STUDENTS.jpg" alt="A Level Students">
+</div>
+
+<!-- Director Message -->
+<div class="message-section">
+  <h1>MESSAGE FROM THE DIRECTOR</h1>
+  <img src="images/Director.jpeg" alt="Director Photo">
+  <p>Welcome to St. Jude SS! It is with great pleasure that I welcome you to our official website. At St. Jude SS, we believe every learner is gifted with unique abilities and boundless potential. Our mission is to provide a supportive and vibrant learning environment that nurtures academic excellence, personal growth, and strong moral values.</p>
+  <p>We are committed to developing future leaders who are innovative, disciplined, and ready to contribute to society. Explore our website to discover the many programs, achievements, and opportunities that make our school a home of excellence.</p>
+  <p><strong>Director</strong><br>St. Jude Secondary School</p>
+</div>
+
+<!-- Headteacher Message -->
+<div class="message-section">
+  <h1 style="font-style: italic;">MESSAGE FROM THE HEADTEACHER</h1>
+  <img src="images/depty.jpg" alt="Headteacher Photo">
+  <p>As Head Teacher, I am committed to maintaining high educational standards and fostering a culture of respect, curiosity, and achievement among our students. Together, we continue to uphold the values that make St. Jude SS a beacon of excellence.</p>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div>
+    <h3>Quick Links</h3>
+    <a href="index.html">Home</a><br>
+    <a href="about.html">About</a><br>
+    <a href="services.html">Services</a><br>
+    <a href="gallery.html">Gallery</a><br>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div>
+    <h3>Contact Us</h3>
+    <p>
+      St. Jude Secondary School<br>
+      P.O Box 501, Masaka<br>
+      Tel: +256 772602636<br>
+      Email: stjudessmasaka@gmail.com
+    </p>
+  </div>
+  <div>
+    <h3>Location</h3>
+    <p>Kyabakuza, Masaka, Uganda</p>
+  </div>
+</footer>
+
+<div class="copyright">
+  © 2025 St. Jude Secondary School. All rights reserved.
+</div>
+
+<!-- Slider Script -->
+<script>
+  const slides = document.querySelectorAll('.slides img');
+  let current = 0;
+  const nextBtn = document.getElementById('next');
+  const prevBtn = document.getElementById('prev');
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.remove('active');
+      if (i === index) slide.classList.add('active');
+    });
+  }
+
+  nextBtn.addEventListener('click', () => {
+    current = (current + 1) % slides.length;
+    showSlide(current);
+  });
+
+  prevBtn.addEventListener('click', () => {
+    current = (current - 1 + slides.length) % slides.length;
+    showSlide(current);
+  });
+
+  setInterval(() => {
+    current = (current + 1) % slides.length;
+    showSlide(current);
+  }, 5000);
+</script>
+
+</body>
+</html>

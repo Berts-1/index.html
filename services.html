@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>St. Jude SS - Services</title>
+<style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+        font-family: "Segoe UI", sans-serif;
+        background:#f4f4f4;
+        color:#222;
+        line-height:1.6;
+    }
+
+    /* HEADER */
+    header {
+        width:100%;
+        background:#dfe2e6;
+        color: rgb(16, 13, 156);
+        text-align:center;
+        padding:15px 10px;
+    }
+
+    header h1 { font-size:1.8em; }
+    header p { font-style:italic; }
+
+    /* NAVIGATION */
+    nav {
+        width:100%;
+        background:#004080;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        flex-wrap:wrap;
+    }
+
+    nav a {
+        color:white;
+        text-decoration:none;
+        padding:15px 20px;
+        font-weight:bold;
+        transition:0.3s;
+    }
+
+    nav a:hover {background:#002244;}
+
+    nav img {
+        width:60px;
+        height:60px;
+        border-radius:10%;
+        margin:5px 25px;
+        background:white;
+        display:block;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        background:url('images/over view.jpeg') no-repeat center/cover;
+        height:400px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        position:relative;
+        overflow:hidden;
+    }
+
+    .hero::after {
+        content:'';
+        position:absolute;
+        inset:0;
+        background:rgba(0,0,0,0.4);
+    }
+
+    .hero h2 {
+        color:white;
+        font-size:3em;
+        font-weight:bold;
+        z-index:1;
+        text-align:center;
+        animation:fadeIn 3s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        0% {opacity:0; transform:translateY(-30px);}
+        100% {opacity:1; transform:translateY(0);}
+    }
+
+    /* SECTIONS */
+    section {
+        padding:40px 20px;
+        text-align:center;
+    }
+
+    h2.section-title {
+        color:#003366;
+        border-bottom:3px solid #003366;
+        display:inline-block;
+        margin-bottom:20px;
+        padding-bottom:5px;
+    }
+
+    /* COLUMNS */
+    .columns {
+        display:flex;
+        justify-content:space-around;
+        flex-wrap:wrap;
+        margin-top:20px;
+        gap:20px;
+    }
+
+    .column {
+        flex:1 1 45%;
+        text-align:left;
+        background:white;
+        padding:20px;
+        border-radius:8px;
+        box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    ul {list-style-type:square; padding-left:20px;}
+
+    /* TABLES */
+    table {
+        width:95%;
+        margin:20px auto;
+        border-collapse:collapse;
+        background:white;
+        box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+        border:1px solid #ccc;
+        padding:10px;
+        text-align:center;
+    }
+
+    th {background:#003366; color:white;}
+
+    /* FOOTER */
+    footer {
+        background:#002244;
+        color:white;
+        display:flex;
+        justify-content:space-around;
+        flex-wrap:wrap;
+        padding:30px 20px;
+        gap:20px;
+    }
+
+    footer div {
+        flex:1 1 250px;
+        min-width:250px;
+    }
+
+    footer h3 {
+        border-bottom:2px solid white;
+        margin-bottom:10px;
+    }
+
+    footer a {
+        color:#99ccff;
+        text-decoration:none;
+    }
+
+    footer a:hover {text-decoration:underline;}
+    .copyright {
+        background:#001122;
+        color:white;
+        text-align:center;
+        padding:10px;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:992px){
+        .hero {height:350px;}
+        .hero h2 {font-size:2.5em;}
+    }
+
+    @media(max-width:768px){
+        nav {flex-direction:column;}
+        nav img {margin:10px 0;}
+        .columns {flex-direction:column;}
+        .column {flex:1 1 100%;}
+        .hero {height:300px;}
+        .hero h2 {font-size:2em;}
+    }
+
+    @media(max-width:480px){
+        nav a {padding:10px; font-size:0.9em;}
+        .hero h2 {font-size:1.5em;}
+        footer {flex-direction:column; text-align:center;}
+        footer div {width:100%;}
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>St. Jude Secondary School</h1>
+    <p>“Education is Wealth”</p>
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <img src="images/logo.png" alt="School Logo">
+    <a href="services.html">SERVICES</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="contact.html">CONTACT</a>
+</nav>
+
+<div class="hero">
+    <h2>SERVICES</h2>
+</div>
+
+<section>
+    <h2 class="section-title">O’ Level Subjects Offered</h2>
+    <div class="columns">
+        <div class="column">
+            <ul>
+                <li>English Language</li>
+                <li>Mathematics</li>
+                <li>Biology</li>
+                <li>Chemistry</li>
+                <li>Physics</li>
+                <li>Luganda</li>
+            </ul>
+        </div>
+        <div class="column">
+            <ul>
+                <li>Geography</li>
+                <li>History</li>
+                <li>CRE</li>
+                <li>Computer Studies</li>
+                <li>Agriculture</li>
+                <li>Chinese</li>
+                <li>Fine Art</li>
+                <li>Music</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">A’ Level Subjects Offered</h2>
+    <h3>Principles (Sciences)</h3>
+    <table>
+        <tr><th>Subject</th><th>Code</th></tr>
+        <tr><td>Physics</td><td>PHY</td></tr>
+        <tr><td>Chemistry</td><td>CHE</td></tr>
+        <tr><td>Biology</td><td>BIO</td></tr>
+        <tr><td>Mathematics</td><td>MTC</td></tr>
+        <tr><td>Agriculture</td><td>AGRIC</td></tr>
+    </table>
+
+    <h3>Principles (Arts)</h3>
+    <table>
+        <tr><th>Subject</th><th>Code</th></tr>
+        <tr><td>History</td><td>HIS</td></tr>
+        <tr><td>Economics</td><td>ECO</td></tr>
+        <tr><td>Geography</td><td>GEO</td></tr>
+        <tr><td>Entrepreneurship</td><td>ENT</td></tr>
+        <tr><td>Luganda</td><td>LUG</td></tr>
+        <tr><td>Fine Art</td><td>F/A</td></tr>
+        <tr><td>Divinity</td><td>DIV</td></tr>
+        <tr><td>Islam</td><td>IRE</td></tr>
+    </table>
+
+    <h3>Subsidiaries</h3>
+    <ul>
+        <li>General Paper</li>
+        <li>ICT</li>
+        <li>Sub Math</li>
+    </ul>
+</section>
+
+<section>
+    <h2 class="section-title">2023 O’ Level Results</h2>
+    <table>
+        <tr><th>Grade</th><th>Number of students</th></tr>
+        <tr><td>First grade</td><td>200</td></tr>
+        <tr><td>Second grade</td><td>155</td></tr>
+        <tr><td>Third grade<td>45</td></tr>
+        <tr><td>Fourth grade</td><td>0</td></tr>
+        <tr><td>TOTAL NUMBER OF STUDENTS</td><td>400</td></tr>
+    </table>
+
+    <h2 class="section-title">2023 A’ Level Results</h2>
+    <table>
+        <tr><th>Name</th><th>Combination</th><th>Points</th></tr>
+        <tr><td>Tabula John</td><td>HLG</td><td>20</td></tr>
+        <tr><td>Mary Namatovu</td><td>HEG</td><td>19</td></tr>
+        <tr><td>Sarah Kisa</td><td>GEM</td><td>18</td></tr>
+    </table>
+
+    <h3>Sciences</h3>
+    <table>
+        <tr><th>Name</th><th>Combination</th><th>Points</th></tr>
+        <tr><td>Paul Ssemanda</td><td>PCB</td><td>18</td></tr>
+        <tr><td>Agnes Nakato</td><td>PCM</td><td>17</td></tr>
+    </table>
+</section>
+
+<footer>
+    <div>
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a><br>
+        <a href="about.html">About</a><br>
+        <a href="services.html">Services</a><br>
+        <a href="gallery.html">Gallery</a><br>
+        <a href="contact.html">Contact</a>
+    </div>
+    <div>
+        <h3>Contact Us</h3>
+        <p>St. Jude Secondary School<br>
+        P.O Box 501, Masaka<br>
+        Tel: +256 772602636<br>
+        Email: info@stjudessmasaka@gmail.com</p>
+    </div>
+    <div>
+        <h3>Location</h3>
+        <p>Kyabakuza Masaka, Uganda</p>
+    </div>
+</footer>
+
+<div class="copyright">
+    © 2025 St. Jude Secondary School. All rights reserved.
+</div>
+
+</body>
+</html>
